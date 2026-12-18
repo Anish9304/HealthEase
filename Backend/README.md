@@ -68,8 +68,8 @@ POST /api/auth/signup
 **Body:**
 ```json
 {
-  "name": "Arjun Sharma",
-  "email": "arjun@example.com",
+  "name": "Arun Sharma",
+  "email": "arun@example.com",
   "password": "pass123",
   "phone": "9876543210",
   "address": "Civil Lines, Raipur",
@@ -85,8 +85,8 @@ Role must be `VOLUNTEER` or `SENIOR_CITIZEN`.
   "message": "Account created successfully",
   "data": {
     "id": 1,
-    "name": "Arjun Sharma",
-    "email": "arjun@example.com",
+    "name": "Arun Sharma",
+    "email": "arun@example.com",
     "phone": "9876543210",
     "address": "Civil Lines, Raipur",
     "role": "VOLUNTEER"
@@ -103,7 +103,7 @@ POST /api/auth/login
 **Body:**
 ```json
 {
-  "email": "arjun@example.com",
+  "email": "arun@example.com",
   "password": "pass123"
 }
 ```
@@ -235,14 +235,3 @@ When you add security, here's what to change:
 3. **Add JWT** or session-based auth and move CORS config into `SecurityFilterChain`.
 
 ---
-
-## ✅ Categories (suggestions for frontend dropdown)
-
-- Grocery Shopping
-- Medical Appointment
-- Home Repair
-- Cooking Assistance
-- Transportation
-- Technology Help
-- Companionship
-- Other
